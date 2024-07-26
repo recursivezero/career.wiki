@@ -1,3 +1,3 @@
 Welcome to the career wiki!
 
-Adding openings
+We are growing startup. currently developing few basic web pages. 
